@@ -160,6 +160,7 @@ class Solution {
 ---
 
 ##### Find the starting point of a cycle.
+```java
 class Solution {
     public int cycleStart(Node head) {
         HashSet<Node> seen = new HashSet<>();
@@ -176,6 +177,7 @@ class Solution {
         return -1;
     }
 }
+```
 
 ```java
 class Solution {
